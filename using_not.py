@@ -1,15 +1,3 @@
-#height = int (input())
-#weight = int (input())
-#if not height == 172:
-#    print ("we are glad to see you")
-#else:
-#    print("work on ur height or weight")
-#x = 10
-#y = 10
-#print (x is y)
-x = 1000
-y = 1000
-print(x is y)
 age = int(input("what your age: "))
 id_card = True
 if age >= 18:
