@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration - Noble School</title>
+</head>
+
+<body>
+
+    <h1>NOBLE SCHOOL</h1>
+    <h2>Student Registration Request</h2>
+
+    <p>Please fill in the information below.</p>
+
+    <form action="/register" method="POST">
+
+        <label for="student_name">Student's Full Name:</label>
+        <input type="text" id="student_name" name="student_name" required>
+
+        <br><br>
+
+        <label for="student_class">Select Class:</label>
+        <select id="student_class" name="student_class" required>
+            <option value="">Choose a class</option>
+            <option value="SS1">SS1</option>
+            <option value="SS2">SS2</option>
+            <option value="SS3">SS3</option>
+        </select>
+
+        <br><br>
+
+        <button type="submit">Submit Registration Request</button>
+
+    </form>
+
+    <br>
+
+    <a href="/">Back to Homepage</a>
+
+</body>
+</html>
