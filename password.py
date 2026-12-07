@@ -26,8 +26,8 @@ for s in range(1,sym_want + 1):
 	syms = ran.choice(sym_list)
 	sym += syms
 pre_password = sym + letters + num
-list_password = list(password)
-ran.shuffle(final)
-password  = ''.join(final)
-print(passw)
-
+list_password = list(pre_password)
+ran.shuffle(list_password)
+print(list_password)
+password  = ''.join(list_password)
+print(password)
